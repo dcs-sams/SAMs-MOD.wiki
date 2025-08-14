@@ -3,7 +3,7 @@ Original [HighDigitSAMs](https://github.com/Auranis/HighDigitSAMs) mod by Aurani
 
 [HighDigitSAMs Ultimate Compilation](https://github.com/HFXLegion/HighDigitSAMs-Ultimate-Compilation) (fork of Auranis' mod) by HFXLegion. (License: MIT)
 
-_I have also reached out to LetMePickThat, the creator of the [2SAP](https://forum.dcs.world/topic/275571-sam-sites-asset-pack-a-3d-assets-mod-to-populate-you-sam-sites-farp-and-other-bases/) and [S-300](https://forum.dcs.world/topic/275571-sam-sites-asset-pack-a-3d-assets-mod-to-populate-you-sam-sites-farp-and-other-bases/) Google Drive downloads, for permission to include his work here, as well, since his public posts do not mention any License._
+LetMePickThat and Strigoi_dk, the creators of the [2SAP](https://forum.dcs.world/topic/275571-sam-sites-asset-pack-a-3d-assets-mod-to-populate-you-sam-sites-farp-and-other-bases/) and [S-300](https://forum.dcs.world/topic/275571-sam-sites-asset-pack-a-3d-assets-mod-to-populate-you-sam-sites-farp-and-other-bases/) Google Drive downloads, have also granted permission to include their work here.
 
 # Contributors
 Highly recommend reading through ["How to Contribute"](https://opensource.guide/how-to-contribute/) by the OpenSource Guide project.
