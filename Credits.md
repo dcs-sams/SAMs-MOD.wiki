@@ -1,4 +1,6 @@
 # Previous Projects
+The projects that have come before this one: 
+
 Original [HighDigitSAMs](https://github.com/Auranis/HighDigitSAMs) mod by Auranis.  (License: MIT) 
 
 [HighDigitSAMs Ultimate Compilation](https://github.com/HFXLegion/HighDigitSAMs-Ultimate-Compilation) (fork of Auranis' mod) by HFXLegion. (License: MIT)  
